@@ -18,6 +18,7 @@ import {
 } from '@/components/ui/dialog';
 import {
   AlertDialog,
+  AlertDialogTrigger,
   AlertDialogAction,
   AlertDialogCancel,
   AlertDialogContent,
@@ -686,12 +687,12 @@ const Profile = () => {
           </CardHeader>
           <CardContent>
             <AlertDialog open={isLogoutDialogOpen} onOpenChange={setIsLogoutDialogOpen}>
-              <DialogTrigger asChild>
+              <AlertDialogTrigger asChild>
                 <Button variant="destructive" className="gap-2">
                   <LogOut className="w-4 h-4" />
                   Logout
                 </Button>
-              </DialogTrigger>
+              </AlertDialogTrigger>
               <AlertDialogContent>
                 <AlertDialogHeader>
                   <AlertDialogTitle>Confirm Logout</AlertDialogTitle>
